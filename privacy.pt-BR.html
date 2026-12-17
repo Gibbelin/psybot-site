@@ -12,10 +12,10 @@
 <p class="langs"><a href="privacy.html">Русский</a> · <a href="privacy.en.html">English</a> · <a href="privacy.uk.html">Українська</a> · <a href="privacy.de.html">Deutsch</a> · <a href="privacy.fr.html">Français</a> · <a href="privacy.es.html">Español</a> · <a href="privacy.pt.html">Português (Portugal)</a> · <strong>Português (Brasil)</strong> · <a href="privacy.ar.html">العربية</a></p>
 
 <h1>Política de privacidade do PsyBot</h1>
-<p class="date">Versão de 6 de dezembro de 2026. Esta é uma tradução do <a href="privacy.html">original em russo</a>; em caso de divergência, prevalece o texto em russo.</p>
+<p class="date">Versão de 18 de dezembro de 2026. Esta é uma tradução do <a href="privacy.html">original em russo</a>; em caso de divergência, prevalece o texto em russo.</p>
 
 <h2 id="about">1. Sobre este documento</h2>
-<p>O PsyBot é um aplicativo para Android com o qual um profissional que atende em prática privada (doravante, o <strong>proprietário</strong>) gerencia os agendamentos dos seus clientes pelos aplicativos de mensagens Telegram, Max e WhatsApp. O aplicativo é desenvolvido e distribuído pelo empresário individual Dmitrii Fomin, Geórgia (doravante, o <strong>desenvolvedor</strong>).</p>
+<p>O PsyBot é um aplicativo para Android com o qual um profissional que atende em prática privada (doravante, o <strong>proprietário</strong>) gerencia os agendamentos dos seus clientes pelos aplicativos de mensagens Telegram, Max, WhatsApp e VK. O aplicativo é desenvolvido e distribuído pelo empresário individual Dmitrii Fomin, Geórgia (doravante, o <strong>desenvolvedor</strong>).</p>
 <p>Este documento descreve quais dados o aplicativo trata, onde eles ficam guardados, a quem são transmitidos e como excluí-los. Ele se aplica ao aplicativo PsyBot no Google Play e ao servidor intermediário do desenvolvedor descrito na seção 5.</p>
 <p><strong>Papéis.</strong> É o proprietário quem decide quais clientes atender e quais informações guardar sobre eles; por isso, em relação aos dados dos seus clientes, o proprietário é o controlador dos dados. O desenvolvedor fornece o programa e não tem acesso aos dados do proprietário nem dos seus clientes, com uma única exceção: o trânsito criptografado dos eventos recebidos do WhatsApp (seção 5), em que o desenvolvedor atua como operador em nome do proprietário.</p>
 
@@ -26,7 +26,7 @@
 <h3>3.1. Dados do proprietário</h3>
 <ul>
 <li>configurações do negócio: nome, idiomas, fuso horário, moeda, agenda, serviços e preços, textos das mensagens do bot, link geral da sessão, documento de acordo para os clientes;</li>
-<li>credenciais dos aplicativos de mensagens conectados (token do bot do Telegram, token do Max, identificador do número e token do WhatsApp), guardadas de forma criptografada;</li>
+<li>credenciais dos aplicativos de mensagens conectados (token do bot do Telegram, token do Max, identificador do número e token do WhatsApp, chave de acesso da comunidade do VK), guardadas de forma criptografada;</li>
 <li>quando uma conta Google é conectada: o endereço da conta e os tokens de acesso ao Google Agenda e ao Google Drive, guardados de forma criptografada;</li>
 <li>a senha do backup, se o proprietário tiver ativado o backup no Google Drive, guardada de forma criptografada;</li>
 <li>as configurações de bloqueio do aplicativo, se o proprietário o tiver ativado: o hash do PIN, o código de recuperação e a chave de criptografia do banco de dados, guardados de forma criptografada e não incluídos no backup;</li>
@@ -35,7 +35,7 @@
 <h3>3.2. Dados dos clientes do proprietário</h3>
 <p>A ficha do cliente é criada quando o cliente escreve pela primeira vez ao bot do proprietário em um aplicativo de mensagens ou quando o proprietário adiciona o cliente manualmente. Nela podem ficar guardados:</p>
 <ul>
-<li>o identificador da conta do cliente no aplicativo de mensagens (identificador numérico do Telegram ou do Max, número de telefone do WhatsApp) e o nome de usuário do Telegram;</li>
+<li>o identificador da conta do cliente no aplicativo de mensagens (identificador numérico do Telegram, do Max ou do VK, número de telefone do WhatsApp) e o nome de usuário do Telegram;</li>
 <li>um pseudônimo e um nome, obtidos do perfil do aplicativo de mensagens ou inseridos pelo proprietário;</li>
 <li>o idioma, o fuso horário e a moeda do cliente;</li>
 <li>os contatos que o proprietário adicionou manualmente (por exemplo, telefone ou e-mail);</li>
@@ -51,12 +51,14 @@
 
 <h2 id="sharing">4. Para onde os dados são transmitidos</h2>
 <h3>4.1. Aplicativos de mensagens</h3>
-<p>Para que o bot funcione, o aplicativo troca mensagens com os servidores do Telegram, do Max e do WhatsApp (Meta) diretamente do dispositivo do proprietário, por meio das interfaces de programação oficiais desses serviços. As mensagens que o bot envia e recebe são tratadas por esses serviços de acordo com as regras deles:</p>
+<p>Para que o bot funcione, o aplicativo troca mensagens com os servidores do Telegram, do Max, do WhatsApp (Meta) e do VK diretamente do dispositivo do proprietário, por meio das interfaces de programação oficiais desses serviços. As mensagens que o bot envia e recebe são tratadas por esses serviços de acordo com as regras deles:</p>
 <ul>
 <li>Telegram — <a href="https://telegram.org/privacy">telegram.org/privacy</a></li>
 <li>Max — <a href="https://max.ru/legal">max.ru/legal</a></li>
 <li>WhatsApp Business Platform (Meta) — <a href="https://www.whatsapp.com/legal/privacy-policy">whatsapp.com/legal/privacy-policy</a></li>
+<li>VK — <a href="https://vk.ru/privacy">vk.ru/privacy</a></li>
 </ul>
+<p>No VK, o bot responde em nome da comunidade do proprietário. Por isso, a correspondência dos clientes com o bot fica guardada nas mensagens da comunidade e é visível para o proprietário e para as pessoas a quem ele tenha dado acesso a essas mensagens.</p>
 <p>O desenvolvedor não tem acesso às contas do proprietário nesses serviços.</p>
 <p><strong>Controle pelo bot (assinatura Ultimate, por opção do proprietário).</strong> O proprietário pode associar o seu chat pessoal do Telegram ao próprio bot. O aplicativo passa então a enviar para esse chat mensagens sobre os eventos — pedidos, agendamentos, reagendamentos, cancelamentos, pagamentos — com os apelidos dos clientes, datas e valores, e executa os comandos do proprietário a partir do chat. Essas mensagens passam pelos servidores do Telegram, assim como a correspondência do bot com os clientes, e ficam guardadas na conta do Telegram do proprietário; o desenvolvedor não as recebe. Em um chat assim se reúnem informações sobre todos os clientes, por isso convém proteger a conta do Telegram com a verificação em duas etapas. A exibição dos apelidos nas mensagens pode ser desativada; o chat é desassociado no aplicativo ou no próprio bot.</p>
 

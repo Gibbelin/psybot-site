@@ -12,10 +12,10 @@
 <p class="langs"><a href="privacy.html">Русский</a> · <strong>English</strong> · <a href="privacy.uk.html">Українська</a> · <a href="privacy.de.html">Deutsch</a> · <a href="privacy.fr.html">Français</a> · <a href="privacy.es.html">Español</a> · <a href="privacy.pt.html">Português (Portugal)</a> · <a href="privacy.pt-BR.html">Português (Brasil)</a> · <a href="privacy.ar.html">العربية</a></p>
 
 <h1>PsyBot Privacy Policy</h1>
-<p class="date">Version of 6 December 2026. This is a translation of the <a href="privacy.html">Russian original</a>; if the texts differ, the Russian version applies.</p>
+<p class="date">Version of 18 December 2026. This is a translation of the <a href="privacy.html">Russian original</a>; if the texts differ, the Russian version applies.</p>
 
 <h2 id="about">1. About this document</h2>
-<p>PsyBot is an Android app that a private-practice specialist (the <strong>owner</strong>) uses to book their clients through the Telegram, Max and WhatsApp messengers. The app is developed and distributed by Dmitrii Fomin, individual entrepreneur, Georgia (the <strong>developer</strong>).</p>
+<p>PsyBot is an Android app that a private-practice specialist (the <strong>owner</strong>) uses to book their clients through the Telegram, Max, WhatsApp and VK messengers. The app is developed and distributed by Dmitrii Fomin, individual entrepreneur, Georgia (the <strong>developer</strong>).</p>
 <p>This document describes what data the app processes, where it is stored, who it is shared with and how to delete it. It applies to the PsyBot app on Google Play and to the developer’s relay server described in section 5.</p>
 <p><strong>Roles.</strong> The owner decides which clients to book and what information to keep about them, so the owner is the controller of their clients’ data. The developer provides the software and has no access to the data of the owner or the owner’s clients, with one exception: the encrypted relay of incoming WhatsApp events (section 5), where the developer acts as a processor on the owner’s behalf.</p>
 
@@ -26,7 +26,7 @@
 <h3>3.1. Owner’s data</h3>
 <ul>
 <li>business settings: name, languages, time zone, currency, schedule, services and prices, bot message texts, the general meeting link, the agreement document for clients;</li>
-<li>credentials of connected messengers (Telegram bot token, Max token, WhatsApp phone number ID and token), stored encrypted;</li>
+<li>credentials of connected messengers (Telegram bot token, Max token, WhatsApp phone number ID and token, VK community access key), stored encrypted;</li>
 <li>when a Google account is connected: the account address and access tokens for Google Calendar and Google Drive, stored encrypted;</li>
 <li>the backup password, if the owner has turned on backup to Google Drive, stored encrypted;</li>
 <li>app sign-in settings, if the owner has turned sign-in on: the PIN hash, the recovery code and the database encryption key, stored encrypted and not included in the backup;</li>
@@ -35,7 +35,7 @@
 <h3>3.2. Data of the owner’s clients</h3>
 <p>A client card is created when a client first writes to the owner’s bot in a messenger, or when the owner adds the client manually. It may contain:</p>
 <ul>
-<li>the client’s account identifier in the messenger (numeric Telegram or Max ID, WhatsApp phone number) and Telegram username;</li>
+<li>the client’s account identifier in the messenger (numeric Telegram, Max or VK ID, WhatsApp phone number) and Telegram username;</li>
 <li>an alias and a name taken from the messenger profile or entered by the owner;</li>
 <li>the client’s language, time zone and currency;</li>
 <li>contacts added manually by the owner (for example, phone or e-mail);</li>
@@ -51,12 +51,14 @@
 
 <h2 id="sharing">4. Where data is sent</h2>
 <h3>4.1. Messengers</h3>
-<p>To run the bot, the app exchanges messages with the Telegram, Max and WhatsApp (Meta) servers directly from the owner’s device through their official APIs. Messages sent and received by the bot are processed by these services under their own rules:</p>
+<p>To run the bot, the app exchanges messages with the Telegram, Max, WhatsApp (Meta) and VK servers directly from the owner’s device through their official APIs. Messages sent and received by the bot are processed by these services under their own rules:</p>
 <ul>
 <li>Telegram — <a href="https://telegram.org/privacy">telegram.org/privacy</a></li>
 <li>Max — <a href="https://max.ru/legal">max.ru/legal</a></li>
 <li>WhatsApp Business Platform (Meta) — <a href="https://www.whatsapp.com/legal/privacy-policy">whatsapp.com/legal/privacy-policy</a></li>
+<li>VK — <a href="https://vk.ru/privacy">vk.ru/privacy</a></li>
 </ul>
+<p>On VK, the bot replies on behalf of the owner’s community. The clients’ correspondence with the bot is therefore stored in the community’s messages and is visible to the owner and to anyone the owner has given access to those messages.</p>
 <p>The developer has no access to the owner’s accounts in these services.</p>
 <p><strong>Control via the bot (Ultimate subscription, at the owner’s choice).</strong> The owner can link their personal Telegram chat with their own bot. The app then sends messages about events to this chat — requests, bookings, reschedules, cancellations, payments — with client aliases, dates and amounts, and carries out the owner’s commands from the chat. These messages pass through Telegram’s servers, like the bot’s correspondence with clients, and are stored in the owner’s Telegram account; the developer does not receive them. Such a chat gathers information about all clients, so the Telegram account should be protected with two-step verification. Showing aliases in messages can be turned off; the chat is unlinked in the app or in the bot itself.</p>
 

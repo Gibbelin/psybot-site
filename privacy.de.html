@@ -12,10 +12,10 @@
 <p class="langs"><a href="privacy.html">Русский</a> · <a href="privacy.en.html">English</a> · <a href="privacy.uk.html">Українська</a> · <strong>Deutsch</strong> · <a href="privacy.fr.html">Français</a> · <a href="privacy.es.html">Español</a> · <a href="privacy.pt.html">Português (Portugal)</a> · <a href="privacy.pt-BR.html">Português (Brasil)</a> · <a href="privacy.ar.html">العربية</a></p>
 
 <h1>Datenschutzerklärung von PsyBot</h1>
-<p class="date">Fassung vom 6. Dezember 2026. Dies ist eine Übersetzung des <a href="privacy.html">russischen Originals</a>; bei Abweichungen gilt der russische Text.</p>
+<p class="date">Fassung vom 18. Dezember 2026. Dies ist eine Übersetzung des <a href="privacy.html">russischen Originals</a>; bei Abweichungen gilt der russische Text.</p>
 
 <h2 id="about">1. Worum es in diesem Dokument geht</h2>
-<p>PsyBot ist eine Android-App, mit der eine Fachkraft in privater Praxis (im Folgenden <strong>Inhaber</strong>) die Termine ihrer Klienten über die Messenger Telegram, Max und WhatsApp verwaltet. Die App wird vom Einzelunternehmer Dmitrii Fomin, Georgien (im Folgenden <strong>Entwickler</strong>), entwickelt und vertrieben.</p>
+<p>PsyBot ist eine Android-App, mit der eine Fachkraft in privater Praxis (im Folgenden <strong>Inhaber</strong>) die Termine ihrer Klienten über die Messenger Telegram, Max, WhatsApp und VK verwaltet. Die App wird vom Einzelunternehmer Dmitrii Fomin, Georgien (im Folgenden <strong>Entwickler</strong>), entwickelt und vertrieben.</p>
 <p>Das Dokument beschreibt, welche Daten die App verarbeitet, wo sie gespeichert werden, an wen sie übermittelt werden und wie man sie löscht. Es gilt für die App PsyBot bei Google Play und für den in Abschnitt 5 beschriebenen Vermittlungsserver des Entwicklers.</p>
 <p><strong>Rollen.</strong> Der Inhaber entscheidet selbst, welche Klienten er einträgt und welche Angaben er über sie speichert; deshalb ist er für die Daten seiner Klienten der Verantwortliche. Der Entwickler stellt die Software bereit und hat keinen Zugriff auf die Daten des Inhabers und seiner Klienten – mit einer einzigen Ausnahme: der verschlüsselten Weiterleitung eingehender WhatsApp-Ereignisse (Abschnitt 5), bei der der Entwickler als Auftragsverarbeiter des Inhabers handelt.</p>
 
@@ -26,7 +26,7 @@
 <h3>3.1. Daten des Inhabers</h3>
 <ul>
 <li>Geschäftseinstellungen: Name, Sprachen, Zeitzone, Währung, Zeitplan, Leistungen und Preise, Texte der Bot-Nachrichten, allgemeiner Link zur Sitzung, Vereinbarungsdokument für Klienten;</li>
-<li>Zugangsdaten der verbundenen Messenger (Token des Telegram-Bots, Max-Token, Kennung der Telefonnummer und Token von WhatsApp), verschlüsselt gespeichert;</li>
+<li>Zugangsdaten der verbundenen Messenger (Token des Telegram-Bots, Max-Token, Kennung der Telefonnummer und Token von WhatsApp, Zugriffsschlüssel der VK-Community), verschlüsselt gespeichert;</li>
 <li>bei verbundenem Google-Konto: die Kontoadresse und die Zugriffstoken für Google Kalender und Google Drive, verschlüsselt gespeichert;</li>
 <li>das Passwort der Sicherung, wenn der Inhaber die Sicherung in Google Drive eingeschaltet hat, verschlüsselt gespeichert;</li>
 <li>Einstellungen der Anmeldung in der App, wenn der Inhaber sie eingeschaltet hat: der Hash der PIN, der Wiederherstellungscode und der Schlüssel der Datenbankverschlüsselung, verschlüsselt gespeichert und nicht in der Sicherung enthalten;</li>
@@ -35,7 +35,7 @@
 <h3>3.2. Daten der Klienten des Inhabers</h3>
 <p>Eine Klientenkarte wird angelegt, wenn ein Klient dem Bot des Inhabers zum ersten Mal im Messenger schreibt oder wenn der Inhaber den Klienten von Hand anlegt. Darin können gespeichert sein:</p>
 <ul>
-<li>die Kennung des Kontos des Klienten im Messenger (numerische Kennung bei Telegram oder Max, Telefonnummer bei WhatsApp) und der Telegram-Benutzername;</li>
+<li>die Kennung des Kontos des Klienten im Messenger (numerische Kennung bei Telegram, Max oder VK, Telefonnummer bei WhatsApp) und der Telegram-Benutzername;</li>
 <li>ein Alias und ein Name, aus dem Messenger-Profil übernommen oder vom Inhaber eingegeben;</li>
 <li>Sprache, Zeitzone und Währung des Klienten;</li>
 <li>Kontakte, die der Inhaber von Hand hinzugefügt hat (zum Beispiel Telefon oder E-Mail);</li>
@@ -51,12 +51,14 @@
 
 <h2 id="sharing">4. Wohin Daten übermittelt werden</h2>
 <h3>4.1. Messenger</h3>
-<p>Für den Betrieb des Bots tauscht die App Nachrichten mit den Servern von Telegram, Max und WhatsApp (Meta) direkt vom Gerät des Inhabers über deren offizielle Programmierschnittstellen aus. Nachrichten, die der Bot sendet und empfängt, werden von diesen Diensten nach deren Regeln verarbeitet:</p>
+<p>Für den Betrieb des Bots tauscht die App Nachrichten mit den Servern von Telegram, Max, WhatsApp (Meta) und VK direkt vom Gerät des Inhabers über deren offizielle Programmierschnittstellen aus. Nachrichten, die der Bot sendet und empfängt, werden von diesen Diensten nach deren Regeln verarbeitet:</p>
 <ul>
 <li>Telegram — <a href="https://telegram.org/privacy">telegram.org/privacy</a></li>
 <li>Max — <a href="https://max.ru/legal">max.ru/legal</a></li>
 <li>WhatsApp Business Platform (Meta) — <a href="https://www.whatsapp.com/legal/privacy-policy">whatsapp.com/legal/privacy-policy</a></li>
+<li>VK — <a href="https://vk.ru/privacy">vk.ru/privacy</a></li>
 </ul>
+<p>In VK antwortet der Bot im Namen der Community des Inhabers. Der Schriftverkehr der Klienten mit dem Bot wird daher in den Nachrichten der Community gespeichert und ist für den Inhaber sowie für alle sichtbar, denen er Zugriff auf diese Nachrichten gegeben hat.</p>
 <p>Der Entwickler hat keinen Zugriff auf die Konten des Inhabers bei diesen Diensten.</p>
 <p><strong>Steuerung über den Bot (Abo Ultimate, auf Wunsch des Inhabers).</strong> Der Inhaber kann seinen persönlichen Telegram-Chat mit dem eigenen Bot verknüpfen. Die App sendet dann Meldungen über Ereignisse in diesen Chat — Anfragen, Termine, Verschiebungen, Absagen, Zahlungen — mit Klienten-Pseudonymen, Daten und Beträgen und führt die Befehle des Inhabers aus dem Chat aus. Diese Meldungen laufen über die Server von Telegram, wie auch der Schriftverkehr des Bots mit Klienten, und werden im Telegram-Konto des Inhabers gespeichert; der Entwickler erhält sie nicht. In einem solchen Chat sammeln sich Angaben zu allen Klienten, daher sollte das Telegram-Konto mit der zweistufigen Bestätigung geschützt werden. Die Anzeige der Pseudonyme in Meldungen lässt sich ausschalten; der Chat wird in der App oder im Bot selbst getrennt.</p>
 
